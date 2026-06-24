@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Pedidos - Admin</title>
+</head>
+<body>
+    <h1>Pedidos Recebidos 📋</h1>
+    
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID do Pedido</th>
+            <th>Cliente</th>
+            <th>Sabor</th>
+            <th>Quantidade</th>
+        </tr>
+        
+        {% for pedido in pedidos %}
+        <tr>
+            <td>{{ pedido['id'] }}</td>
+            <td>{{ pedido['nome_cliente'] }}</td>
+            <td>{{ pedido['sabor'] }}</td>
+            <td>{{ pedido['quantidade'] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    
+    <br>
+    <a href="/">Ir para a Loja</a>
+</body>
+</html>
